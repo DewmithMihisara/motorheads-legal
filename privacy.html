@@ -16,18 +16,18 @@
   <a class="btn" href="mailto:itsmotorheads@gmail.com">Contact</a>
 </div><span class="plus l"></span><span class="plus r"></span></header>
 <section class="hero">
-  <p class="eyebrow"><span>Legal</span><i></i><span>Last updated 25 December 2026</span></p>
+  <p class="eyebrow"><span>Legal</span><i></i><span>Last updated 27 December 2026</span></p>
   <h1>Privacy Policy</h1>
   <p class="lede">What the MotorHeads Studio app accesses and stores, and what it never touches.</p>
 </section>
 <div class="hatch"></div>
 <main>
-  <p>This policy covers MotorHeads Studio (“the app”), the Meta app run by the MotorHeads team.</p>
+  <p>This policy covers MotorHeads Studio (“the app”), the Meta and TikTok app run by the MotorHeads team.</p>
 
   <h2>What the app is</h2>
   <p>The app is a private tool. The MotorHeads team uses it to make short car videos (reels) and to schedule them on its
-     own Facebook Page, <b>MotorHeads</b>, and its own Instagram account, <b>@motorheads_911</b>. It is not offered to the
-     public. Nobody else can sign in to it, and it has no sign-up.</p>
+     own Facebook Page, <b>MotorHeads</b>, its own Instagram account, <b>@motorheads_911</b>, and its own TikTok account.
+     It is not offered to the public. Nobody else can sign in to it, and it has no sign-up.</p>
 
   <h2>What the app accesses</h2>
   <p>The app connects only to the MotorHeads Facebook Page and the @motorheads_911 Instagram account. It uses these
@@ -37,27 +37,37 @@
     <li><code>pages_manage_posts</code>: to schedule, and if needed cancel, reels on the MotorHeads Page;</li>
     <li><code>instagram_basic</code> and <code>instagram_content_publish</code>: to publish reels on @motorheads_911.</li>
   </ul>
+  <p>On TikTok, the app connects only to the MotorHeads team's own TikTok account, after the team logs in with TikTok.
+     It uses these TikTok permissions:</p>
+  <ul>
+    <li><code>user.info.basic</code>: to show which TikTok account is connected (its name and picture);</li>
+    <li><code>video.publish</code>: to post reels on that account at their scheduled time, with the audience and
+        settings the team chose for each post.</li>
+  </ul>
 
   <h2>What the app does not collect</h2>
   <p>The app does not collect, store or process information about other people. It does not read followers, viewers,
-     commenters or messages, and it has no login for other users. It shows no ads, and it does not sell or share data.</p>
+     commenters or messages on Facebook, Instagram or TikTok, and it has no login for other users. It shows no ads, and it does not sell or share data.</p>
 
   <h2>What the app stores</h2>
   <ul>
     <li><b>Posting records</b>, in the MotorHeads team's own database (hosted by Supabase): the link of the source
-        video, the post title, description and hashtags, the scheduled time, and the ID Facebook or Instagram gives
-        the post.</li>
-    <li><b>Video files</b>: a reel waiting to be posted on Instagram is kept in private storage until it is posted,
-        then removed.</li>
-    <li><b>Access tokens</b>: kept only on the MotorHeads team's own computers and in its server's private settings.
-        They are never published or shared.</li>
+        video, the post title, description and hashtags, the scheduled time, the TikTok post settings (who can see the post,
+        comments, duet, stitch, content disclosure), and the ID Facebook, Instagram or TikTok gives the post.</li>
+    <li><b>Video files</b>: a reel waiting to be posted on Instagram or TikTok is kept in private storage until it is
+        posted, then removed.</li>
+    <li><b>Access tokens</b>: the Meta token is kept only on the MotorHeads team's own computers and in its server's
+        private settings. The TikTok login (access and refresh token, and the account's TikTok ID) is stored encrypted
+        in the team's server vault. They are never published or shared.</li>
   </ul>
 
   <h2>How long data is kept</h2>
-  <p>Posting records are kept as the channel's posting history. Video files are removed after they are posted.</p>
+  <p>Posting records are kept as the channel's posting history. Video files are removed after they are posted. The
+     TikTok login is kept until the team connects another account or removes the app's access on TikTok.</p>
 
   <h2>Services the app uses</h2>
-  <p>Meta (Facebook and Instagram) for posting, and Supabase for the database and temporary video storage. Their own
+  <p>Meta (Facebook and Instagram) and TikTok for posting, and Supabase for the database, the encrypted vault and
+     temporary video storage. Their own
      privacy policies apply to the data they hold.</p>
 
   <h2>Changes</h2>

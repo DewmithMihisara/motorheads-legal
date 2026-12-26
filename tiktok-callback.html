@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Connecting TikTok · MotorHeads Studio</title>
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<script>
+  // TikTok sends the login back here (it only accepts https addresses). This page stores nothing:
+  // it passes the answer straight on to the MotorHeads Studio app running on this computer.
+  if (location.search) location.replace("http://127.0.0.1:8000/api/tiktok/callback" + location.search);
+</script>
+</head>
+<body>
+<div class="rails" aria-hidden="true"></div>
+<header class="nav"><div class="in">
+  <a class="logo" href="/"><img src="/logo.png" alt="MotorHeads" width="175" height="22"></a>
+</div></header>
+<section class="hero">
+  <p class="eyebrow"><span>TikTok</span><i></i><span>MotorHeads Studio</span></p>
+  <h1>Connecting <span class="dim">TikTok…</span></h1>
+  <p class="lede">You are being sent back to MotorHeads Studio on this computer. If nothing happens, make sure the app
+     is running, then press Connect TikTok in the app again.</p>
+</section>
+</body>
+</html>
